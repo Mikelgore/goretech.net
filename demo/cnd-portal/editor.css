@@ -1,0 +1,19 @@
+dialog.wide{width:min(1100px,96vw);padding:0;max-height:94dvh}
+.wide>div:first-child{padding:17px 24px;border-bottom:1px solid #dee6ef}
+.workspace{display:grid;grid-template-columns:1.6fr 1fr;align-items:start}
+.workspace form{padding:20px 24px;margin:0;grid-template-columns:1fr 1fr;gap:14px;min-width:0}
+.workspace form>*{min-width:0;grid-column:1/-1}
+.workspace form>label:nth-child(2),.workspace form>label:nth-child(4){grid-column:1}
+.workspace form>label:nth-child(3),.workspace form>label:nth-child(5){grid-column:2}
+.workspace textarea{min-height:194px;line-height:1.6}
+aside{position:sticky;top:0;max-height:93dvh;overflow:auto;background:#f3f7fc;padding:20px;border-left:1px solid #dde5f0;min-height:100%}
+aside h3,aside p{margin:0 0 10px}aside p,.ref p{font-size:14px}
+aside input,aside select{width:100%;margin-bottom:9px}
+.ref{background:white;border:1px solid #dce4ee;border-radius:10px;padding:14px;margin:12px 0;overflow-wrap:anywhere}
+.ref strong,.ref small{display:block;margin:7px 0}.ref strong{font-size:15px}
+.ref a,.ref button,aside button{padding:6px 10px;font-size:14px}
+.ref a{color:#145ac9} .ref p{margin:8px 0}.ref .pill{color:#1655a3}
+#attached:empty{display:none}#attached .ref{margin:7px 0;padding:9px 12px;font-size:14px}
+details summary{color:#1758b1;font-weight:600;cursor:pointer;font-size:14px}details{margin:10px 0}
+#notice{color:#9c4514;font-size:14px}#notice:empty{display:none}
+@media(max-width:760px){.workspace{display:block}.workspace form{padding:15px}aside{position:static;max-height:none}.workspace form>label:nth-child(n){grid-column:1/-1}}
